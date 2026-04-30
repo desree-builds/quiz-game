@@ -1,0 +1,192 @@
+/* BASIC RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: pink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  font-family: sans-serif;
+}
+
+.container {
+  background-color: rgb(120, 184, 162);
+  border-radius: 1rem;
+  box-shadow: 0 0 10px 30px rgba(163, 88, 165, 0.472);
+}
+
+/* SCREENS */
+.screen {
+  display: none;
+  padding: 2rem;
+  text-align: center;
+}
+
+.screen.active {
+  display: block;
+}
+
+/*START SCREEN */
+
+#start-screen h1 {
+  color: rgba(182, 95, 41, 0.7);
+  margin-bottom: 25px;
+  font-size: 2.5rem;
+}
+
+#start-screen p {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.quiz-header {
+  margin-bottom: 2rem;
+}
+
+#question-text {
+  color: orangered;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.answer-btn {
+  padding: 1rem;
+  color: #333;
+  background-color: aquamarine;
+  border: 2px solid #eadbc8;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.answer-btn:hover {
+  background-color: #c8e6c9;
+  border-color: #a8d8a9;
+}
+
+.answer-btn.correct {
+  background-color: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+.answer-btn.incorrect {
+  background-color: #fff0f0;
+  color: #ffbdbd;
+  border-color: #dc3545;
+}
+
+.progress-bar {
+  height: 10px;
+  background-color: white;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progress {
+  height: 100%;
+  background-color: rgb(110, 110, 201);
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+/*RESULT SCREEN*/
+
+#result-screen h1 {
+  color: orangered;
+  margin-bottom: 1rem;
+}
+
+.result-info {
+  background-color: #f8f0e5;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+.result-info p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+#result-message {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: orangered;
+  margin-top: 10px;
+}
+
+button {
+  background-color: #976018;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 15px 30px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #c88200;
+}
+
+#restart-btn {
+  padding: 1rem 2rem;
+  color: white;
+  background-color: orangered;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  /*When we hit 500px and below, the container will take 100% of the width and the padding will be reduced to 1rem*/
+  .screen {
+    padding: 1rem;
+  }
+
+  #start-screen h1 {
+    font-size: 2rem;
+  }
+
+  #question-text {
+    font-size: 1.3rem;
+  }
+
+  .answer-btn {
+    padding: 12px;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 12px 25px;
+  }
+}
